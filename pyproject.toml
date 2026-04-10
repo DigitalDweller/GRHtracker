@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventory-tracker"
+version = "0.1.0"
+description = "Inventory tracker with automated invoice PDF generation."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fpdf2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+inventory-tracker = "inventory_tracker.cli:main"
